@@ -1,0 +1,20 @@
+{
+  "name": "configupdater",
+  "package": "ConfigUpdater",
+  "version": "1.0.0",
+  "title": "مكتبة configupdater — مكتبة configupdater للغة APL للغة APL",
+  "description": "مكتبة configupdater للغة APL. كلمات عربية للغة APL تلف حزمة configupdater.",
+  "entry": "configupdater_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ConfigUpdater"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "configupdater"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-configupdater"
+}
